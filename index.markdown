@@ -19,5 +19,5 @@ Started in the field of Robotics, I grew my research interests in control theory
 
 # Blogs
 * [Coffee and the Automation of Cause and Effect](./pages/blog-2026-12-1.html) (2026-12-1).
-* [Frankenstein, AI and Schizophrenia](./pages/blog-2026-7-1.md) (2026-7-1).
-* [Glenn Gould and his Cyberpunk Era](./pages/blog-2020-12-11.md) (2020-12-11).
+* [Frankenstein, AI and Schizophrenia](./pages/blog-2026-7-1.html) (2026-7-1).
+* [Glenn Gould and his Cyberpunk Era](./pages/blog-2020-12-11.html) (2020-12-11).
