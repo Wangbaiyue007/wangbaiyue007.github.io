@@ -49,6 +49,17 @@ body {
   line-height: 1.55;
 }
 
+@media screen {
+  body {
+    background-color: #faf5eb;
+    color: #6a6a6a;
+  }
+
+  a {
+    color: #236ea6;
+  }
+}
+
 .blog-content {
   max-width: 42rem;
   margin: 0 auto;
