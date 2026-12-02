@@ -12,7 +12,7 @@ I am an incoming Electrical and Computer Engineering Ph.D. student at University
 Started in the field of Robotics, I grew my research interests in control theory. Then I looked deeper into the foundamentals such as mechanics, dynamical systems, and geometry. My current research interests lie in the intersection of control theory, dynamical systems, geometry, and learning. I think control and learning are similar in the fact that they are both artificially designed systems to fit or steer reality.
 * [Here](./assets/pdf/Research_Statement.pdf) is a more detailed research statement. 
 * My publications can be found on [google scholar](https://scholar.google.com/citations?user=Yef0e8wAAAAJ&hl=en&oi=ao).
-* My one-page [CV](./assets/pdf/Resume.pdf).
+* My one-page [Resume](./assets/pdf/Resume.pdf).
 
 # Blogs
 * [Coffee, Caffeine and the Automated Cause and Effect](./pages/blog-2026-12-1.html) (2026-12-1).
