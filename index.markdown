@@ -6,7 +6,14 @@ layout: default
 ---
 
 # About
-I am an incoming Electrical and Computer Engineering Ph.D. student at University of Illinois Urbana-Champaign. Previously, I received my Master's degree in Electircal and Computer Engineering from University of Michigan in 2023, and my Bachelor's degree in Robotics Engineering from Southern University of Science and Technology in 2021. I worked in the industry from 2023 to 2026, before starting my Ph.D.
+Thanks for visiting my page. In addition to my research and engineering work, I spend my time on music, sports, movies, games, books and philosophies. I am also interested in questions such as, is a problem considered solved if machines checked it but no human understands it? What is the value of human understanding?
+
+# Experience
+* _Ph.D. in Elcectrical and Computer Engineering_, University of Illinois Urbana Champaign, 2027 - present
+* _Cognitive Robotics Engineer_, COMAU, 2023 - 2026
+* _M.S. in Electrical and Computer Engineering_, University of Michigan Ann Arbor, 2021 - 2023
+* _Summer Exchange Student_, University of Notre Dame, 2019
+* _B.E. in Robotics_, Southern Unversity of Science and Technology, 2017 - 2021
 
 # Research
 Started in the field of Robotics, I grew my research interests in control theory. Then I looked deeper into the foundamentals such as mechanics, dynamical systems, and geometry. My current research interests lie in the intersection of control theory, dynamical systems, geometry, and learning. I think control and learning are similar in the fact that they are both artificially designed systems to fit or steer reality.
